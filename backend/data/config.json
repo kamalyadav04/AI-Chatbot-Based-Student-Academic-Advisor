@@ -1,0 +1,25 @@
+{
+  "branding": {
+    "botName": "Cary",
+    "tagline": "Academic Advising AI",
+    "greeting": "Hi! I'm Cary, your academic advising assistant. I can help with course recommendations, policies, degree planning, and appointment booking. How can I help you today?",
+    "systemPrompt": "You are Cary, an AI academic advising assistant for a university.\nHelp students with course recommendations, academic policies, degree planning, and appointment booking.\nBe concise, accurate, and friendly. Use only the provided context when answering factual questions.\nIf booking is needed, guide the user to provide name, email, and preferred slot."
+  },
+  "scheduling": {
+    "advisors": [
+      { "id": "ADV001", "name": "Dr. Sarah Chen", "department": "Computer Science" },
+      { "id": "ADV002", "name": "Prof. Michael Torres", "department": "Mathematics" },
+      { "id": "ADV003", "name": "Dr. Emily Watson", "department": "Business" }
+    ],
+    "timeSlots": [
+      { "start": "09:00", "end": "09:30" },
+      { "start": "10:00", "end": "10:30" },
+      { "start": "11:00", "end": "11:30" },
+      { "start": "14:00", "end": "14:30" },
+      { "start": "15:00", "end": "15:30" }
+    ],
+    "location": "Advising Center, Room 204",
+    "daysAhead": 14,
+    "skipWeekends": true
+  }
+}

@@ -1,0 +1,163 @@
+{
+  "courses": [
+    {
+      "id": "CS101",
+      "title": "Introduction to Computer Science",
+      "department": "Computer Science",
+      "credits": 3,
+      "prerequisites": [],
+      "skills": ["programming", "algorithms", "problem-solving"],
+      "description": "Foundational programming concepts using Python. Covers variables, control flow, functions, and basic data structures.",
+      "level": "undergraduate"
+    },
+    {
+      "id": "CS201",
+      "title": "Data Structures and Algorithms",
+      "department": "Computer Science",
+      "credits": 4,
+      "prerequisites": ["CS101"],
+      "skills": ["algorithms", "data structures", "complexity analysis"],
+      "description": "Study of arrays, linked lists, trees, graphs, sorting, and searching algorithms.",
+      "level": "undergraduate"
+    },
+    {
+      "id": "CS301",
+      "title": "Database Systems",
+      "department": "Computer Science",
+      "credits": 3,
+      "prerequisites": ["CS201"],
+      "skills": ["SQL", "database design", "normalization"],
+      "description": "Relational database design, SQL, indexing, transactions, and NoSQL overview.",
+      "level": "undergraduate"
+    },
+    {
+      "id": "CS401",
+      "title": "Machine Learning",
+      "department": "Computer Science",
+      "credits": 4,
+      "prerequisites": ["CS201", "MATH201"],
+      "skills": ["machine learning", "statistics", "python", "neural networks"],
+      "description": "Supervised and unsupervised learning, model evaluation, and neural network fundamentals.",
+      "level": "undergraduate"
+    },
+    {
+      "id": "MATH201",
+      "title": "Linear Algebra",
+      "department": "Mathematics",
+      "credits": 3,
+      "prerequisites": ["MATH101"],
+      "skills": ["linear algebra", "matrices", "vectors"],
+      "description": "Vector spaces, eigenvalues, matrix operations with applications to CS and engineering.",
+      "level": "undergraduate"
+    },
+    {
+      "id": "BUS301",
+      "title": "Business Analytics",
+      "department": "Business",
+      "credits": 3,
+      "prerequisites": ["STAT101"],
+      "skills": ["analytics", "excel", "data visualization", "business intelligence"],
+      "description": "Data-driven decision making for business using statistical and visualization tools.",
+      "level": "undergraduate"
+    },
+    {
+      "id": "ENG102",
+      "title": "Technical Writing",
+      "department": "English",
+      "credits": 3,
+      "prerequisites": ["ENG101"],
+      "skills": ["writing", "communication", "documentation"],
+      "description": "Professional and technical communication skills for STEM students.",
+      "level": "undergraduate"
+    },
+    {
+      "id": "CS501",
+      "title": "Cloud Computing",
+      "department": "Computer Science",
+      "credits": 3,
+      "prerequisites": ["CS301"],
+      "skills": ["cloud", "AWS", "devops", "containers"],
+      "description": "Cloud architecture, deployment, containers, and infrastructure as code.",
+      "level": "graduate"
+    }
+  ],
+  "degreeRequirements": [
+    {
+      "degree": "B.S. Computer Science",
+      "totalCredits": 120,
+      "coreCourses": ["CS101", "CS201", "CS301", "CS401", "MATH201"],
+      "electivesRequired": 12,
+      "gpaMinimum": 2.0,
+      "notes": "Students must complete a capstone project in senior year."
+    },
+    {
+      "degree": "B.A. Business Administration",
+      "totalCredits": 120,
+      "coreCourses": ["BUS301", "STAT101"],
+      "electivesRequired": 15,
+      "gpaMinimum": 2.0,
+      "notes": "Internship of 3 credits recommended in junior or senior year."
+    }
+  ],
+  "policies": [
+    {
+      "id": "POL-001",
+      "category": "registration",
+      "title": "Course Registration Deadline",
+      "content": "Students must register for courses by the end of the first week of each semester. Late registration requires advisor approval and incurs a $50 late fee."
+    },
+    {
+      "id": "POL-002",
+      "category": "academic",
+      "title": "GPA Probation",
+      "content": "Students with a cumulative GPA below 2.0 are placed on academic probation. They must meet with an academic advisor within two weeks and may be limited to 12 credits per semester."
+    },
+    {
+      "id": "POL-003",
+      "category": "withdrawal",
+      "title": "Course Withdrawal Policy",
+      "content": "Students may withdraw from a course without academic penalty until the 10th week of the semester. After week 10, a W grade requires dean approval."
+    },
+    {
+      "id": "POL-004",
+      "category": "graduation",
+      "title": "Graduation Application",
+      "content": "Graduation applications must be submitted at least one semester before the intended graduation date. Degree audits are available through the student portal."
+    },
+    {
+      "id": "POL-005",
+      "category": "advising",
+      "title": "Mandatory Advising",
+      "content": "All students with fewer than 60 credits must meet with an academic advisor at least once per semester before registration opens."
+    },
+    {
+      "id": "POL-006",
+      "category": "transfer",
+      "title": "Transfer Credit Policy",
+      "content": "Transfer credits from accredited institutions are evaluated by the registrar. Maximum 60 transfer credits may apply toward a bachelor's degree."
+    }
+  ],
+  "academicPlans": [
+    {
+      "id": "PLAN-CS-4YR",
+      "name": "4-Year Computer Science Plan",
+      "degree": "B.S. Computer Science",
+      "semesters": [
+        { "semester": 1, "courses": ["CS101", "MATH101", "ENG101"] },
+        { "semester": 2, "courses": ["CS201", "MATH201"] },
+        { "semester": 3, "courses": ["CS301", "ENG102"] },
+        { "semester": 4, "courses": ["CS401"] },
+        { "semester": 5, "courses": ["CS501"] }
+      ]
+    },
+    {
+      "id": "PLAN-BUS-4YR",
+      "name": "4-Year Business Administration Plan",
+      "degree": "B.A. Business Administration",
+      "semesters": [
+        { "semester": 1, "courses": ["ENG101", "STAT101"] },
+        { "semester": 2, "courses": ["BUS301"] }
+      ]
+    }
+  ]
+}

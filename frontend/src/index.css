@@ -1,0 +1,72 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html,
+  body {
+    @apply text-ink-800 antialiased;
+    font-feature-settings: 'cv11', 'ss01';
+  }
+  body {
+    background: radial-gradient(ellipse at top, #eef2ff 0%, #f8fafc 50%, #ffffff 100%);
+    background-attachment: fixed;
+  }
+}
+
+@layer components {
+  .glass {
+    @apply bg-white/80 backdrop-blur-md border border-white/40;
+  }
+  .gradient-text {
+    @apply bg-gradient-to-r from-brand-600 to-accent-600 bg-clip-text text-transparent;
+  }
+  .gradient-brand {
+    background: linear-gradient(135deg, #6366f1 0%, #8b5cf6 100%);
+  }
+  .card {
+    @apply bg-white rounded-2xl border border-ink-200/60 shadow-card;
+  }
+  .input-field {
+    @apply w-full text-sm border border-ink-200 rounded-xl px-3.5 py-2.5 bg-white
+           placeholder:text-ink-400
+           focus:ring-2 focus:ring-brand-500/30 focus:border-brand-500 focus:outline-none
+           transition;
+  }
+  .btn-primary {
+    @apply px-5 py-2.5 rounded-xl text-white text-sm font-medium
+           bg-gradient-to-r from-brand-600 to-accent-600
+           hover:from-brand-700 hover:to-accent-700
+           shadow-card hover:shadow-elevated
+           disabled:opacity-50 disabled:cursor-not-allowed
+           transition-all;
+  }
+  .btn-ghost {
+    @apply px-3.5 py-2 rounded-xl text-sm font-medium text-ink-600
+           border border-ink-200 hover:bg-ink-50 hover:text-ink-800
+           transition;
+  }
+  .chip {
+    @apply text-xs px-2.5 py-1 rounded-full font-medium;
+  }
+}
+
+@layer utilities {
+  .scrollbar-thin::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+  .scrollbar-thin::-webkit-scrollbar-thumb {
+    @apply bg-ink-300 rounded-full;
+  }
+  .scrollbar-thin::-webkit-scrollbar-thumb:hover {
+    @apply bg-ink-400;
+  }
+  .scrollbar-thin::-webkit-scrollbar-track {
+    background: transparent;
+  }
+  .shimmer-bg {
+    background: linear-gradient(110deg, #f1f5f9 30%, #e2e8f0 50%, #f1f5f9 70%);
+    background-size: 200% 100%;
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "name": "academic-advising-chatbot-backend",
+  "version": "1.0.0",
+  "description": "AI-powered Academic Advising Chatbot API",
+  "main": "src/server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "seed": "node scripts/seed.js",
+    "check": "node scripts/check-setup.js",
+    "test:conversations": "node scripts/test-conversations.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.21.0",
+    "mongoose": "^8.7.0",
+    "openai": "^4.67.0",
+    "uuid": "^10.0.0"
+  },
+  "devDependencies": {
+    "mongodb-memory-server": "^10.1.2"
+  }
+}
